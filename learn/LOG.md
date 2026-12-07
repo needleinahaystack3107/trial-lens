@@ -46,3 +46,4 @@ One line per day the data changed, written by `.github/workflows/daily.yml`.
 - 2026-12-03: 300 trials, 1272 chunks
 - 2026-12-04: 300 trials, 1266 chunks
 - 2026-12-05: 300 trials, 1266 chunks
+- 2026-12-07: 300 trials, 1247 chunks
